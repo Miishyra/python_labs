@@ -49,7 +49,7 @@ class Queue:
         return f"Очередь: {list(self._data)}"
 
 if __name__ == "__main__":
-    print("=== Тестирование Стека ===")
+    print("Тестирование Стека")
     s = Stack()
     s.push(1)
     s.push(2)
@@ -60,7 +60,7 @@ if __name__ == "__main__":
     print(f"Размер: {len(s)}")
     print(f"Пустой? {s.is_empty()}")
     
-    print("\n=== Тестирование Очереди ===")
+    print("Тестирование Очереди")
     q = Queue()
     q.enqueue(1)
     q.enqueue(2)

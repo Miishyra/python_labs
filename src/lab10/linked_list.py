@@ -82,7 +82,7 @@ class SinglyLinkedList:
         return " ".join(result)
 
 if __name__ == "__main__":
-    print("=== Тестирование Связного Списка ===")
+    print("Тестирование Связного Списка")
     lst = SinglyLinkedList()
     
     print("Добавляем в конец: 1, 2, 3")
