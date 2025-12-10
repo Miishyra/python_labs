@@ -139,7 +139,7 @@ print(group.list())
 ![Картинка 1](img/lab9/list.png)
 ### Для add() 
 ```python
-    group.add(Student('Моргунова Александра Денисовна', '2008-04-01', 'БИВТ-25-1', 4.8))
+    group.add(Student('Моргунова Александра', '2008-04-01', 'БИВТ-25-1', 4.8))
     print("Студент успешно добавлен")
     students = group.list()
     for student in students:
@@ -148,7 +148,7 @@ print(group.list())
 ![Картинка 1](img/lab9/add.png)
 ### Для find() 
 ```python
-    found = group.find('Моргунова Александра Денисовна')
+    found = group.find('Моргунова Александрa')
     print("Найденные студенты:")
     for student in found:
         print(f"{student.fio}, {student.birthdate}, {student.group}, {student.gpa}")
